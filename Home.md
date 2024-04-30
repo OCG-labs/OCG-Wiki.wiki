@@ -22,3 +22,12 @@ Set up custom alerts for [google analytics](https://analytics.google.com/)
 * Apply all custom alert suggestions under their anomalous triggers. Details on an anomalous detection [here](https://support.google.com/analytics/answer/9517187?hl=en).
 
 <img width="1890" alt="analytics-custom-insights" src="https://github.com/OCG-labs/OCG-Wiki/assets/121247975/646c7ad8-5ca5-489b-9fe6-ff4b92d4d7f1">
+
+## ChatGPT Integration w/ Vtiger
+
+Exploring the financial needs and implementation uses of ChatGPT API along with OCG's current use of Vtiger as a CRM.
+
+### Pricing
+OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens]()
+#### Tokens
+### OpenAI Playground
