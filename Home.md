@@ -9,11 +9,16 @@ Set up custom alerts for [google analytics](https://analytics.google.com/)
 ### 🚀 Getting Started
 
 * Login to [Google Analytics](https://analytics.google.com/) account
-* Nagivate to **Home** section.
+* Navigate to **Home** section.
+
 <img width="1893" alt="analytics-home" src="https://github.com/OCG-labs/OCG-Wiki/assets/121247975/3a768ff9-3521-465e-8b42-e635d8da1b7b">
+
 * Scroll down to **Insights & Recommendations**
 * Click on **View all insights**
+
 <img width="1889" alt="analytics-insight" src="https://github.com/OCG-labs/OCG-Wiki/assets/121247975/526e5985-540f-4890-8dd7-af55fe0f7a8d">
+
 * Click on **Create** to make a new alert
 * Apply all custom alert suggestions under their anomalous triggers. Details on an anomalous detection [here](https://support.google.com/analytics/answer/9517187?hl=en).
+
 <img width="1890" alt="analytics-custom-insights" src="https://github.com/OCG-labs/OCG-Wiki/assets/121247975/646c7ad8-5ca5-489b-9fe6-ff4b92d4d7f1">
