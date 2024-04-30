@@ -27,6 +27,10 @@ Set up custom alerts for [google analytics](https://analytics.google.com/)
 
 Exploring the financial needs and implementation uses of ChatGPT API along with OCG's current use of Vtiger as a CRM.
 
+### Tokens
+
+Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API](https://github.com/OCG-labs/OCG-Wiki/wiki#batch-api) for discount prices at the cost of speed.
+
 ### Pricing
 
 OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](https://github.com/OCG-labs/OCG-Wiki/wiki#tokens). This paragraph is about 35 tokens:
@@ -56,10 +60,6 @@ OpenAI API can utilize multiple models each with different capabilities and pric
 #### Audio Models
 
 ![audio-model-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/d415e26a-5d13-4f62-b62d-8d94898afe5b)
-
-### Tokens
-
-Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API](https://github.com/OCG-labs/OCG-Wiki/wiki#batch-api) for discount prices at the cost of speed.
 
 ### Batch API
 
