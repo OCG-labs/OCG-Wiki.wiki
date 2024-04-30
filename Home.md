@@ -1,10 +1,11 @@
-Welcome to the OCG-Wiki wiki!
+## Introduction
+Welcome to the OCG-Wiki wiki! Below you will find various step-by-step tutorials for employees.
 
-# 📄 Anomalous Analytics OCG Creative
+## 📄 Anomalous Analytics OCG Creative
 
 This is a how-to tutorial on how to setup custom alerts for GA4 analytics.
 
-## 🚀 Getting Started
+### 🚀 Getting Started
 
 * Login to Google Analytics account
 * Nagivate to **Home** section.
