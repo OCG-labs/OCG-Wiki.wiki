@@ -30,7 +30,8 @@ Exploring the financial needs and implementation uses of ChatGPT API along with 
 ### Pricing
 
 OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](https://github.com/OCG-labs/OCG-Wiki/wiki#tokens). This paragraph is about 35 tokens:
-Exploring the depths of space, scientists uncover mysteries beyond imagination, revealing the wonders of distant galaxies and the secrets of the universe."
+
+"Exploring the depths of space, scientists uncover mysteries beyond imagination, revealing the wonders of distant galaxies and the secrets of the universe."
 
 #### GPT-4 Turbo
 
