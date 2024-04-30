@@ -28,6 +28,6 @@ Set up custom alerts for [google analytics](https://analytics.google.com/)
 Exploring the financial needs and implementation uses of ChatGPT API along with OCG's current use of Vtiger as a CRM.
 
 ### Pricing
-OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens]()
-#### Tokens
+OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](71A6skGnhFXh)
+### Tokens
 ### OpenAI Playground
