@@ -31,7 +31,7 @@ Exploring the financial needs and implementation uses of ChatGPT API along with 
 OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](https://github.com/OCG-labs/OCG-Wiki/wiki#tokens).
 
 ### Tokens
-Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API]() for discount prices at the cost of speed.
+Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API](https://github.com/OCG-labs/OCG-Wiki/wiki#t) for discount prices at the cost of speed.
 
 ### Batch API
 
