@@ -61,6 +61,24 @@ OpenAI API can utilize multiple models each with different capabilities and pric
 
 ![audio-model-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/d415e26a-5d13-4f62-b62d-8d94898afe5b)
 
+### Getting Started
+
+**ChatAPI Integration**
+
+* Choose a chat API that would suit OCG's needs for both quality and financial needs.
+
+**Vtiger API Integration**
+
+* Utilize the Vtiger API to interact with relevant CRM data (client data)
+
+**Integration Logic**
+
+* Develop logic to allow for Vtiger data to interact with chat to produce content.
+
+**Authentication and Security**
+
+* Consider appropriate security measures to keep API keys secure.
+
 ### Batch API
 
 This API is a option for Open AI language models and will return completions within 24 hours at a 50% discount. Learn more here: [Batch API Info](https://platform.openai.com/docs/api-reference/batch/create)
