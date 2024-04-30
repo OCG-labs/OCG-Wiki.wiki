@@ -31,9 +31,29 @@ Exploring the financial needs and implementation uses of ChatGPT API along with 
 
 OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](https://github.com/OCG-labs/OCG-Wiki/wiki#tokens).
 
-GPT-4 Turbo
+#### GPT-4 Turbo
 
 ![gpt4-api-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/0119e58b-a919-4078-be98-274bf1a0a231)
+
+#### GPT-4
+
+![gpt4-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/3ead5ed9-44d0-4211-a0bb-d6aac0de3f23)
+
+#### GPT-3.5 Turbo
+
+![gpt3 5-turbo-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/7577fec2-d593-4deb-8099-81fee40c8c07)
+
+#### Assistants API
+
+![assistant-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/2a40351d-fe6a-46b5-b37b-78ec08e98a05)
+
+#### Image Models
+
+![image-model-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/b1cf9f4d-63a2-4e68-8fbf-ebf9e0ae3724)
+
+#### Audio Models
+
+![audio-model-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/d415e26a-5d13-4f62-b62d-8d94898afe5b)
 
 ### Tokens
 
