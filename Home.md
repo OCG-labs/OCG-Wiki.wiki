@@ -65,11 +65,11 @@ OpenAI API can utilize multiple models each with different capabilities and pric
 
 **ChatAPI Integration**
 
-* Choose a chat API that would suit OCG's needs for both quality and financial needs.
+* Choose a chat API that would suit OCG's needs for both quality and financial needs. [API documentation](https://platform.openai.com/docs/overview)
 
 **Vtiger API Integration**
 
-* Utilize the Vtiger API to interact with relevant CRM data (client data)
+* Utilize the Vtiger API to interact with relevant CRM data (client data). [API documentation](https://vtap.vtiger.com/vtap-tools/api-designer)
 
 **Integration Logic**
 
