@@ -28,12 +28,19 @@ Set up custom alerts for [google analytics](https://analytics.google.com/)
 Exploring the financial needs and implementation uses of ChatGPT API along with OCG's current use of Vtiger as a CRM.
 
 ### Pricing
+
 OpenAI API can utilize multiple models each with different capabilities and price points. Prices can be viewed in units of either per 1M or 1K [tokens](https://github.com/OCG-labs/OCG-Wiki/wiki#tokens).
 
+GPT-4 Turbo
+
+![gpt4-api-pricing](https://github.com/OCG-labs/OCG-Wiki/assets/121247975/0119e58b-a919-4078-be98-274bf1a0a231)
+
 ### Tokens
-Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API](https://github.com/OCG-labs/OCG-Wiki/wiki#t) for discount prices at the cost of speed.
+
+Tokens are pieces of words. For every generated 750 words, 1,000 tokens are generated. Language models can use the [Batch API](https://github.com/OCG-labs/OCG-Wiki/wiki#batch-api) for discount prices at the cost of speed.
 
 ### Batch API
 
-This API is a option for Open AI language models and will return completions within 24 hours at a 50% discount. 
+This API is a option for Open AI language models and will return completions within 24 hours at a 50% discount. Learn more here: [Batch API Info](https://platform.openai.com/docs/api-reference/batch/create)
+
 ### OpenAI Playground
